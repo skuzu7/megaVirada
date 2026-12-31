@@ -1,0 +1,253 @@
+
+====================================================================================================
+BASE: 3094 concursos | 11/03/1996 (#1) -> 03/12/2026 (#3094)
+====================================================================================================
+Megas da Virada encontradas (31/12, 2009+): 17
+  2009  #1140  10 27 40 46 49 58  ganhadores6=2
+  2010  #1245  02 10 34 37 43 50  ganhadores6=4
+  2011  #1350  03 04 29 36 45 55  ganhadores6=5
+  2012  #1455  14 32 33 36 41 52  ganhadores6=3
+  2013  #1560  20 30 36 38 47 53  ganhadores6=4
+  2014  #1665  01 05 11 16 20 56  ganhadores6=4
+  2015  #1775  02 18 31 42 51 56  ganhadores6=6
+  2016  #1890  05 11 22 24 51 53  ganhadores6=6
+  2017  #2000  03 06 10 17 34 37  ganhadores6=17
+  2018  #2110  05 10 12 18 25 33  ganhadores6=52
+  2019  #2220  03 35 38 40 57 58  ganhadores6=4
+  2020  #2330  17 20 22 35 41 42  ganhadores6=2
+  2021  #2440  12 15 23 32 33 46  ganhadores6=2
+  2022  #2550  04 05 10 34 58 59  ganhadores6=5
+  2023  #2670  21 24 33 41 48 56  ganhadores6=5
+  2024  #2810  01 17 19 29 50 57  ganhadores6=8
+  2025  #2955  09 13 21 32 33 59  ganhadores6=6
+
+====================================================================================================
+1. FREQUENCIA, ATRASO, VIRADA, CO-OCORRENCIA E DISTRIBUICOES (historico completo)
+====================================================================================================
+Frequencia esperada por dezena: 309.4 | min=250 (dezena 26) max=365 (dezena 10)
+Teste qui-quadrado de uniformidade (59 gl): chi2=84.3  p=0.017  -> REJEITA sorteio uniforme
+Top frequencia absoluta  : 10(365)  53(351)  05(337)  37(335)  27(334)  17(331)  38(331)  30(330)  33(329)  04(328)  43(328)  32(327)
+Menor frequencia absoluta: 26(250)  21(262)  55(265)  15(276)  22(281)  03(285)  12(285)  31(287)  07(289)  48(290)  18(295)  47(295)
+Top ultimos  50 (esp=5, chi2 p=0.57): 10(9)  43(9)  04(8)  06(8)  23(8)  28(8)  36(8)  38(8)  48(8)  57(8)  14(7)  17(7)
+Top ultimos 100 (esp=10, chi2 p=0.52): 58(18)  27(16)  17(15)  30(15)  06(14)  22(14)  43(14)  05(13)  11(13)  14(13)  16(13)  39(13)
+Top ultimos 200 (esp=20, chi2 p=0.74): 27(31)  06(27)  09(27)  10(26)  14(26)  30(26)  58(26)  17(25)  04(24)  23(24)  28(24)  37(24)
+Top ultimos 500 (esp=50, chi2 p=0.81): 27(65)  46(64)  10(63)  11(60)  06(59)  14(59)  17(58)  43(58)  38(56)  09(55)  13(54)  16(54)
+Maior atraso atual (concursos): 26(47)  56(36)  15(34)  08(29)  33(27)  60(24)  45(23)  52(23)  55(19)  02(17)  07(16)  12(16)
+Atraso medio entre aparicoes: 10.02 (teorico 9.0)  | maior atraso historico: dezena 42 = 108
+Atraso atual / atraso medio  : 26(3.89)  56(3.76)  15(3.07)  33(2.89)  08(2.87)  60(2.33)  52(2.31)  45(2.26)  02(1.70)  05(1.64)  55(1.64)  41(1.54)
+Viradas: 17 sorteios, 102 dezenas, esperado por dezena = 1.70
+Top frequencia nas Viradas: 10(5)  33(5)  05(4)  03(3)  17(3)  20(3)  32(3)  34(3)  36(3)  41(3)  56(3)  58(3)
+Dezenas que NUNCA sairam na Virada: 07 08 26 28 39 44 54 60
+Qui-quadrado Viradas: chi2=45.1 p=0.910 (amostra minuscula)
+Pares: esperado 26.2 por par | max=43 | min=10 | dp observado=5.29 vs dp Poisson=5.12
+Top 15 pares: 05-27(43)  36-53(42)  23-53(42)  04-52(42)  38-53(42)  05-11(41)  41-58(41)  10-28(40)  41-53(40)  42-49(40)  46-54(40)  06-34(40)  06-28(40)  10-33(40)  10-25(40)
+  -> maximo de par esperado por puro acaso (200 simulacoes): media=45.2, p95=49; observado=43
+Trios: esperado 1.81 por trio | Top: 09-41-49(8)  05-24-25(8)  29-38-50(8)  24-25-42(8)  06-11-40(8)  36-53-55(8)  04-52-56(8)  29-32-38(8)  04-27-52(8)  08-11-39(8)  10-32-49(8)  04-28-30(8)
+Pares mais repetidos nas Viradas: 32-33(3)  10-34(3)  34-37(2)  40-58(2)  21-33(2)  10-58(2)  12-33(2)  33-41(2)  10-37(2)  05-11(2)
+Soma: media=183.0 dp=39.9 p5=118 p95=248 | teorico media=183.1 dp=40.5 p5=116 p95=250
+Pares/impares  (k pares):  0:1.3%/1.2%  1:8.8%/8.5%  2:24.0%/23.8%  3:30.8%/32.9%  4:24.3%/23.8%  5:9.5%/8.5%  6:1.2%/1.2%   (obs/teorico)
+Faixa 1-30     (k baixas): 0:0.9%/1.2%  1:8.3%/8.5%  2:25.0%/23.8%  3:33.9%/32.9%  4:22.8%/23.8%  5:8.0%/8.5%  6:1.1%/1.2%
+Pelo menos 1 sequencia (n,n+1): obs=42.0% teorico=42.1%
+Repeticao do concurso anterior: media=0.581 dezenas (teorico 0.600)
+Viradas: soma media=176.3 | pares medios=3.00 | baixas medias=2.88
+
+VIES POR ERA (qui-quadrado de uniformidade por bloco de concursos):
+  #1-#1000 (11/03/1996 a 30/08/2008): chi2=64.2 p=0.299 | top5=[5, 41, 33, 42, 53]
+  #1001-#2000 (03/09/2008 a 31/12/2017): chi2=58.5 p=0.495 | top5=[10, 2, 52, 5, 6]
+  #2001-#3094 (03/01/2018 a 03/12/2026): chi2=92.9 p=0.003 | top5=[10, 11, 38, 46, 27]
+  persistencia: spearman(freq #2095-#2594, freq #2595-#3094) = +0.330 (p=0.010)
+  persistencia: spearman(freq #1095-#2094, freq #2095-#3094) = +0.337 (p=0.009)
+
+CHECAGEM POS-HOC: top-6 por frequencia na janela W anterior, testado em #2441-#3094 (654 concursos) [11 janelas testadas -> cuidado com comparacoes multiplas]
+  W=        50: media=0.622 z=+0.81 3ac=5 4ac=0 | por ano 2022..2026 = [0.527, 0.658, 0.693, 0.572, 0.647]
+  W=       100: media=0.612 z=+0.42 3ac=7 4ac=3 | por ano 2022..2026 = [0.609, 0.617, 0.671, 0.559, 0.604]
+  W=       200: media=0.622 z=+0.81 3ac=11 4ac=0 | por ano 2022..2026 = [0.691, 0.725, 0.629, 0.538, 0.561]
+  W=       500: media=0.604 z=+0.14 3ac=5 4ac=0 | por ano 2022..2026 = [0.582, 0.517, 0.65, 0.607, 0.647]
+  W=       750: media=0.662 z=+2.26 3ac=10 4ac=1 | por ano 2022..2026 = [0.682, 0.7, 0.707, 0.614, 0.619]
+  W=      1000: media=0.653 z=+1.92 3ac=10 4ac=0 | por ano 2022..2026 = [0.673, 0.683, 0.714, 0.572, 0.633]
+  W=      1500: media=0.653 z=+1.92 3ac=15 4ac=0 | por ano 2022..2026 = [0.591, 0.692, 0.686, 0.634, 0.655]
+  W=      2000: media=0.628 z=+1.03 3ac=10 4ac=0 | por ano 2022..2026 = [0.591, 0.525, 0.657, 0.621, 0.727]
+  W= desde2018: media=0.662 z=+2.26 3ac=14 4ac=0 | por ano 2022..2026 = [0.591, 0.683, 0.75, 0.6, 0.676]
+  W=      tudo: media=0.630 z=+1.09 3ac=7 4ac=0 | por ano 2022..2026 = [0.7, 0.6, 0.579, 0.655, 0.626]
+
+[features] matriz (3095, 60, 20) construida em 0.2s (cada linha usa SOMENTE concursos anteriores)
+
+====================================================================================================
+2. BACKTEST TEMPORAL (treino so com o passado; pesos do ensemble otimizados em validacao interna de 2 anos)
+====================================================================================================
+Referencia do acaso (hipergeometrica, 6 de 60): media=0.600 acertos/jogo | P(3)=0.9909%  P(4)=0.04288%  P(5)=0.000647%  P(6)=1/50063860
+
+--- Treino ate 2021 -> Teste 2022  (110 concursos, #2441-#2550)  [15s]
+    pesos ensemble (otimizados em 2020-2021, AUC val=0.5139): FREQ+ATRASO=0.3, CO-OCORR=0.0, RANDOM_FOREST=0.0, GBM_VIRADA=0.1, FREQ_VIRADA=0.4, FREQ_LONGA=0.2
+    modelo           media   3ac   4ac   5ac     AUC    percentil vs acaso
+    ACASO esperado   0.600   1.1  0.05 0.001   0.500                    50
+    FREQ+ATRASO      0.627     0     0     0  0.5093                   64%
+    CO-OCORR         0.655     1     0     0  0.5088                   77%
+    RANDOM_FOREST    0.600     2     0     0  0.4991                   48%
+    GBM_VIRADA       0.600     0     0     0  0.4989                   48%
+    FREQ_VIRADA      0.709     1     0     0  0.5297                   94%
+    FREQ_LONGA       0.664     1     0     0  0.5075                   81%
+    ENSEMBLE         0.627     0     0     0  0.5232                   64%
+    VIRADA 2022: sorteio 04 05 10 34 58 59 | top-6 do modelo 03 05 10 22 38 53 -> 2 acerto(s); top-15: 3 (esperado 1.5); posicoes no ranking das sorteadas: [47, 4, 1, 9, 25, 53]
+
+--- Treino ate 2022 -> Teste 2023  (120 concursos, #2551-#2670)  [17s]
+    pesos ensemble (otimizados em 2021-2022, AUC val=0.5231): FREQ+ATRASO=0.2, CO-OCORR=0.3, RANDOM_FOREST=0.0, GBM_VIRADA=0.0, FREQ_VIRADA=0.5, FREQ_LONGA=0.0
+    modelo           media   3ac   4ac   5ac     AUC    percentil vs acaso
+    ACASO esperado   0.600   1.2  0.05 0.001   0.500                    50
+    FREQ+ATRASO      0.667     5     0     0  0.5190                   84%
+    CO-OCORR         0.625     2     0     0  0.5122                   63%
+    RANDOM_FOREST    0.592     0     0     0  0.5101                   43%
+    GBM_VIRADA       0.767     1     0     0  0.5183                   99%
+    FREQ_VIRADA      0.667     0     0     0  0.5123                   84%
+    FREQ_LONGA       0.708     3     0     0  0.5286                   95%
+    ENSEMBLE         0.783     5     0     0  0.5177                  100%
+    VIRADA 2023: sorteio 21 24 33 41 48 56 | top-6 do modelo 05 10 14 33 34 35 -> 1 acerto(s); top-15: 1 (esperado 1.5); posicoes no ranking das sorteadas: [55, 25, 4, 26, 56, 24]
+
+--- Treino ate 2023 -> Teste 2024  (140 concursos, #2671-#2810)  [18s]
+    pesos ensemble (otimizados em 2022-2023, AUC val=0.5282): FREQ+ATRASO=0.1, CO-OCORR=0.0, RANDOM_FOREST=0.0, GBM_VIRADA=0.7, FREQ_VIRADA=0.1, FREQ_LONGA=0.1
+    modelo           media   3ac   4ac   5ac     AUC    percentil vs acaso
+    ACASO esperado   0.600   1.4  0.06 0.001   0.500                    50
+    FREQ+ATRASO      0.671     5     0     0  0.5149                   87%
+    CO-OCORR         0.557     2     0     0  0.5058                   22%
+    RANDOM_FOREST    0.571     1     0     0  0.5012                   30%
+    GBM_VIRADA       0.536     1     0     0  0.4985                   13%
+    FREQ_VIRADA      0.686     2     0     0  0.5007                   92%
+    FREQ_LONGA       0.714     4     0     0  0.5209                   97%
+    ENSEMBLE         0.586     0     0     0  0.4995                   38%
+    VIRADA 2024: sorteio 01 17 19 29 50 57 | top-6 do modelo 10 20 34 41 51 56 -> 0 acerto(s); top-15: 0 (esperado 1.5); posicoes no ranking das sorteadas: [26, 25, 31, 58, 28, 20]
+
+--- Treino ate 2024 -> Teste 2025  (145 concursos, #2811-#2955)  [20s]
+    pesos ensemble (otimizados em 2023-2024, AUC val=0.5264): FREQ+ATRASO=0.2, CO-OCORR=0.0, RANDOM_FOREST=0.0, GBM_VIRADA=0.0, FREQ_VIRADA=0.0, FREQ_LONGA=0.8
+    modelo           media   3ac   4ac   5ac     AUC    percentil vs acaso
+    ACASO esperado   0.600   1.4  0.06 0.001   0.500                    50
+    FREQ+ATRASO      0.655     2     0     0  0.4955                   81%
+    CO-OCORR         0.600     4     0     0  0.5118                   48%
+    RANDOM_FOREST    0.593     1     0     0  0.5079                   43%
+    GBM_VIRADA       0.586     2     0     0  0.5044                   39%
+    FREQ_VIRADA      0.579     1     0     0  0.4990                   34%
+    FREQ_LONGA       0.621     2     0     0  0.4922                   62%
+    ENSEMBLE         0.628     1     0     0  0.4923                   66%
+    VIRADA 2025: sorteio 09 13 21 32 33 59 | top-6 do modelo 10 11 35 37 38 46 -> 0 acerto(s); top-15: 2 (esperado 1.5); posicoes no ranking das sorteadas: [15, 35, 60, 12, 28, 51]
+
+--- Treino ate 2025 -> Teste 2026  (139 concursos, #2956-#3094)  [20s]
+    pesos ensemble (otimizados em 2024-2025, AUC val=0.5099): FREQ+ATRASO=0.2, CO-OCORR=0.8, RANDOM_FOREST=0.0, GBM_VIRADA=0.0, FREQ_VIRADA=0.0, FREQ_LONGA=0.0
+    modelo           media   3ac   4ac   5ac     AUC    percentil vs acaso
+    ACASO esperado   0.600   1.4  0.06 0.001   0.500                    50
+    FREQ+ATRASO      0.554     0     0     0  0.4973                   20%
+    CO-OCORR         0.597     1     0     0  0.4899                   46%
+    RANDOM_FOREST    0.590     0     0     0  0.4927                   41%
+    GBM_VIRADA       0.583     1     0     0  0.5126                   36%
+    FREQ_VIRADA      0.647     0     0     0  0.5004                   77%
+    FREQ_LONGA       0.604     5     0     0  0.5141                   51%
+    ENSEMBLE         0.561     0     0     0  0.4908                   24%
+
+====================================================================================================
+RESUMO DO BACKTEST (ENSEMBLE, 654 concursos 2022-2026)
+====================================================================================================
+Media de acertos/jogo: 0.6330 (acaso 0.6000) | z=+1.20 | p bicaudal=0.230
+Distribuicao de acertos: 0:320 (esp 337.4)  1:260 (esp 247.9)  2:68 (esp 62.0)  3:6 (esp 6.5)  4:0 (esp 0.3)  5:0 (esp 0.0)  6:0 (esp 0.0)
+  FREQ+ATRASO     media=0.6346  z=+1.26  AUC medio=0.5072  3ac=12 4ac=0 5ac=0
+  CO-OCORR        media=0.6040  z=+0.14  AUC medio=0.5057  3ac=10 4ac=0 5ac=0
+  RANDOM_FOREST   media=0.5887  z=-0.41  AUC medio=0.5022  3ac=4 4ac=0 5ac=0
+  GBM_VIRADA      media=0.6101  z=+0.37  AUC medio=0.5066  3ac=5 4ac=0 5ac=0
+  FREQ_VIRADA     media=0.6544  z=+1.98  AUC medio=0.5084  3ac=4 4ac=0 5ac=0
+  FREQ_LONGA      media=0.6606  z=+2.20  AUC medio=0.5126  3ac=15 4ac=0 5ac=0
+  ENSEMBLE        media=0.6330  z=+1.20  AUC medio=0.5047  3ac=6 4ac=0 5ac=0
+Viradas testadas: acertos top-6 = [2, 1, 0, 0] (media 0.75; acaso 0.60)
+
+====================================================================================================
+3. MODELO FINAL (treino com TODO o historico) -> MEGA DA VIRADA 2026
+====================================================================================================
+Pesos otimizados so em 2025-2026: FREQ+ATRASO=0.0, CO-OCORR=0.0, RANDOM_FOREST=0.0, GBM_VIRADA=1.0, FREQ_VIRADA=0.0, FREQ_LONGA=0.0  (AUC val=0.5085)
+PESOS FINAIS = media dos 6 vetores de pesos validados (estabiliza a escolha): FREQ+ATRASO=0.17, CO-OCORR=0.18, RANDOM_FOREST=0.00, GBM_VIRADA=0.30, FREQ_VIRADA=0.17, FREQ_LONGA=0.18
+pos dez  score  z_ens P(modelo)  f100  f500 atraso virada  componentes z: FREQ+A CO-OCO RANDOM GBM_VI FREQ_V FREQ_L
+  1  10  100.0  +2.54    10.88%    12    63      4      5  +0.93 +1.94 +3.57 +3.50 +2.92 +2.70
+  2  46   70.3  +1.34    10.39%     4    64      8      2  -0.47 +1.28 +0.51 +2.77 +0.27 +1.66
+  3  11   64.8  +1.11    10.36%    13    60      1      2  +2.45 +1.57 +0.64 +0.22 +0.27 +1.67
+  4  58   62.5  +1.02    10.49%    18    52      5      3  +0.58 -1.01 +0.66 +3.16 +1.15 -0.17
+  5  53   60.9  +0.95    10.34%     9    51      0      2  +0.72 +1.70 +1.43 +0.84 +0.27 +1.22
+  6  35   60.6  +0.94    10.35%    11    53      8      2  +1.75 +1.70 +1.45 +0.15 +0.27 +1.36
+  7  34   56.9  +0.79    10.26%     4    51      6      3  -0.07 -0.05 +0.71 +1.65 +1.15 +0.68
+  8  38   56.7  +0.78    10.32%    12    56      8      2  +2.47 +0.12 +1.26 -0.19 +0.27 +1.98
+  9  37   55.9  +0.75    10.16%    10    53      3      2  +0.92 +1.60 +0.35 +0.02 +0.27 +1.37
+ 10   5   55.0  +0.72    10.08%    13    49     15      4  +0.28 +1.81 +0.20 -0.09 +2.04 +0.14
+ 11  36   53.1  +0.64    10.32%    11    47      5      3  +0.82 +0.07 +1.28 +1.06 +1.15 -0.12
+ 12  25   52.9  +0.63    10.31%    11    52      7      1  +1.99 +0.33 +0.52 +0.52 -0.62 +1.01
+ 13  56   52.0  +0.59    10.02%     5    54     36      3  -0.98 +0.95 -0.32 +0.93 +1.15 +0.61
+ 14  30   50.5  +0.53    10.23%    15    54      2      1  +1.46 +0.77 +0.46 +0.24 -0.62 +0.98
+ 15  43   47.7  +0.42    10.30%    14    58      8      1  +1.14 -0.35 +1.18 +0.81 -0.62 +0.85
+ 16  33   47.2  +0.40     9.84%     9    48     27      5  -0.25 +1.31 -0.66 -0.90 +2.92 -0.09
+ 17  17   45.1  +0.31    10.01%    15    58      0      3  -0.46 +0.63 +0.99 -0.27 +1.15 +0.90
+ 18  48   44.2  +0.28    10.24%    13    50      7      1  +1.97 -0.50 -0.14 +0.59 -0.62 -0.18
+ 19   6   43.9  +0.26    10.17%    14    59      7      1  -0.34 -0.03 +0.55 +1.25 -0.62 +0.29
+ 20  41   43.1  +0.23     9.95%     6    40     15      3  +0.10 +0.40 -0.69 -0.14 +1.15 -0.05
+ 21  44   42.5  +0.21    10.25%    10    50      2      0  +1.29 +0.01 +1.28 +0.18 -1.50 +1.01
+ 22  57   41.2  +0.15    10.09%     9    49      4      2  +0.51 +0.20 +0.35 +0.02 +0.27 -0.10
+ 23  20   40.4  +0.12     9.95%     8    48      1      3  +0.31 -0.12 -0.52 -0.25 +1.15 -0.14
+ 24  27   39.4  +0.08     9.90%    16    65      4      1  -0.27 +0.76 -0.40 -0.50 -0.62 +1.30
+ 25   4   39.1  +0.07    10.08%    12    52      3      2  -0.11 +0.74 +1.14 -0.11 +0.27 -0.32
+ 26   2   39.0  +0.07     9.94%    12    46     17      2  -0.06 +0.93 -0.68 -0.21 +0.27 -0.41
+ 27  32   38.6  +0.05     9.95%     8    54      1      3  +0.65 +0.07 +1.12 -1.58 +1.15 +1.13
+ 28  16   37.1  -0.01    10.02%    13    54     12      1  +0.17 +0.27 +0.27 -0.19 -0.62 +0.38
+ 29  14   36.8  -0.02    10.01%    13    59      4      1  +0.43 -0.52 -0.04 -0.15 -0.62 +0.81
+ 30  23   36.7  -0.03    10.13%    12    48      3      1  +0.08 +0.16 +1.04 +0.24 -0.62 -0.22
+Probabilidade do modelo: maior=10.88%  menor=9.47%  (acaso puro = 10.00% para cada dezena)
+RF - importancia das features: cooc_quentes=0.098  cooc_ult=0.098  cooc_ult3=0.098  gap_medio=0.091  f_longa=0.090  fall=0.089  atraso_rel=0.084  f500=0.057
+Regressao FREQ+ATRASO - coeficientes padronizados: f10=+0.000  f25=-0.029  f50=+0.018  f100=+0.017  f200=-0.006  f500=-0.038  fall=-0.029  atraso=-0.006  gap_medio=-0.003  atraso_rel=-0.013  anterior=-0.015  f_longa=+0.069
+
+====================================================================================================
+4. JOGOS
+====================================================================================================
+Combinacoes avaliadas: 593,775 (todas as C(30,6) do top-30) | score = soma z_ens + 1.0*media z_pares
+Filtro minimo dos 10 jogos: soma em [118,248] (p5-p95 historico), nao 6 pares/6 impares; sobreposicao max 4 dezenas entre jogos
+
+>> 10 JOGOS DE MAIOR SCORE (com filtro minimo):
+J01: 05 10 11 35 46 53 | score=8.967 (100.0% do maximo) | soma=160 pares=2 baixas=3
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(5, 11, 41, 2.89), (10, 53, 38, 2.3), (5, 10, 38, 2.3)] | pares que ja sairam juntos na Virada: [(5, 10, 2), (5, 11, 2), (5, 53, 1), (10, 46, 1), (11, 53, 1)]
+      parcela dezenas=7.604 parcela pares=1.363 | aparicoes somadas em Viradas=17
+J02: 10 11 37 46 53 58 | score=8.816 (98.3% do maximo) | soma=215 pares=3 baixas=2
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(10, 53, 38, 2.3), (46, 53, 37, 2.11), (11, 46, 36, 1.91)] | pares que ja sairam juntos na Virada: [(10, 37, 2), (10, 46, 1), (10, 58, 2), (11, 53, 1), (46, 58, 1)]
+      parcela dezenas=7.713 parcela pares=1.103 | aparicoes somadas em Viradas=16
+J03: 10 11 38 46 53 56 | score=8.736 (97.4% do maximo) | soma=214 pares=4 baixas=2
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(38, 53, 42, 3.08), (10, 56, 39, 2.5), (10, 53, 38, 2.3)] | pares que ja sairam juntos na Virada: [(10, 46, 1), (11, 53, 1), (11, 56, 1), (38, 53, 1)]
+      parcela dezenas=7.321 parcela pares=1.415 | aparicoes somadas em Viradas=16
+J04: 05 10 11 37 46 56 | score=8.583 (95.7% do maximo) | soma=165 pares=3 baixas=3
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(5, 11, 41, 2.89), (10, 56, 39, 2.5), (5, 10, 38, 2.3)] | pares que ja sairam juntos na Virada: [(5, 10, 2), (5, 11, 2), (5, 56, 1), (10, 37, 2), (10, 46, 1), (11, 56, 1)]
+      parcela dezenas=7.051 parcela pares=1.532 | aparicoes somadas em Viradas=18
+J05: 10 11 30 35 37 46 | score=8.426 (94.0% do maximo) | soma=169 pares=3 baixas=3
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(30, 35, 38, 2.3), (11, 46, 36, 1.91), (10, 37, 36, 1.91)] | pares que ja sairam juntos na Virada: [(10, 37, 2), (10, 46, 1)]
+      parcela dezenas=7.219 parcela pares=1.207 | aparicoes somadas em Viradas=14
+J06: 05 10 37 38 46 53 | score=8.416 (93.9% do maximo) | soma=189 pares=3 baixas=2
+      fortes: [10, 46, 53] | top pares (dezenas, vezes juntas, z): [(38, 53, 42, 3.08), (10, 53, 38, 2.3), (5, 10, 38, 2.3)] | pares que ja sairam juntos na Virada: [(5, 10, 2), (5, 53, 1), (10, 37, 2), (10, 46, 1), (38, 53, 1)]
+      parcela dezenas=7.079 parcela pares=1.337 | aparicoes somadas em Viradas=17
+J07: 10 11 34 36 46 53 | score=8.409 (93.8% do maximo) | soma=190 pares=4 baixas=2
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(36, 53, 42, 3.08), (10, 53, 38, 2.3), (46, 53, 37, 2.11)] | pares que ja sairam juntos na Virada: [(10, 34, 3), (10, 46, 1), (11, 53, 1), (36, 53, 1)]
+      parcela dezenas=7.371 parcela pares=1.038 | aparicoes somadas em Viradas=17
+J08: 05 10 46 53 56 58 | score=8.366 (93.3% do maximo) | soma=228 pares=4 baixas=2
+      fortes: [10, 46, 58] | top pares (dezenas, vezes juntas, z): [(10, 56, 39, 2.5), (10, 53, 38, 2.3), (5, 10, 38, 2.3)] | pares que ja sairam juntos na Virada: [(5, 10, 2), (5, 53, 1), (5, 56, 1), (5, 58, 1), (10, 46, 1), (10, 58, 2), (46, 58, 1)]
+      parcela dezenas=7.159 parcela pares=1.207 | aparicoes somadas em Viradas=19
+J09: 05 10 11 34 46 58 | score=8.347 (93.1% do maximo) | soma=164 pares=4 baixas=3
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(5, 11, 41, 2.89), (5, 10, 38, 2.3), (10, 34, 37, 2.11)] | pares que ja sairam juntos na Virada: [(5, 10, 2), (5, 11, 2), (5, 34, 1), (5, 58, 1), (10, 34, 3), (10, 46, 1), (10, 58, 2), (34, 58, 1), (46, 58, 1)]
+      parcela dezenas=7.518 parcela pares=0.829 | aparicoes somadas em Viradas=19
+J10: 05 10 11 34 37 53 | score=8.332 (92.9% do maximo) | soma=150 pares=2 baixas=3
+      fortes: [10, 11, 53] | top pares (dezenas, vezes juntas, z): [(5, 11, 41, 2.89), (10, 53, 38, 2.3), (5, 10, 38, 2.3)] | pares que ja sairam juntos na Virada: [(5, 10, 2), (5, 11, 2), (5, 34, 1), (5, 53, 1), (10, 34, 3), (10, 37, 2), (11, 53, 1), (34, 37, 2)]
+      parcela dezenas=6.864 parcela pares=1.467 | aparicoes somadas em Viradas=18
+
+>> 5 JOGOS EXTREMOS (sem filtro, score maximo bruto):
+J01: 05 10 11 35 46 53 | score=8.967 (100.0% do maximo) | soma=160 pares=2 baixas=3
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(5, 11, 41, 2.89), (10, 53, 38, 2.3), (5, 10, 38, 2.3)] | pares que ja sairam juntos na Virada: [(5, 10, 2), (5, 11, 2), (5, 53, 1), (10, 46, 1), (11, 53, 1)]
+      parcela dezenas=7.604 parcela pares=1.363 | aparicoes somadas em Viradas=17
+J02: 05 10 11 37 46 53 | score=8.930 (99.6% do maximo) | soma=162 pares=2 baixas=3
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(5, 11, 41, 2.89), (10, 53, 38, 2.3), (5, 10, 38, 2.3)] | pares que ja sairam juntos na Virada: [(5, 10, 2), (5, 11, 2), (5, 53, 1), (10, 37, 2), (10, 46, 1), (11, 53, 1)]
+      parcela dezenas=7.410 parcela pares=1.519 | aparicoes somadas em Viradas=17
+J03: 05 10 11 46 53 56 | score=8.916 (99.4% do maximo) | soma=181 pares=3 baixas=3
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(5, 11, 41, 2.89), (10, 56, 39, 2.5), (10, 53, 38, 2.3)] | pares que ja sairam juntos na Virada: [(5, 10, 2), (5, 11, 2), (5, 53, 1), (5, 56, 1), (10, 46, 1), (11, 53, 1), (11, 56, 1)]
+      parcela dezenas=7.254 parcela pares=1.663 | aparicoes somadas em Viradas=18
+J04: 05 10 11 46 53 58 | score=8.913 (99.4% do maximo) | soma=183 pares=3 baixas=3
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(5, 11, 41, 2.89), (10, 53, 38, 2.3), (5, 10, 38, 2.3)] | pares que ja sairam juntos na Virada: [(5, 10, 2), (5, 11, 2), (5, 53, 1), (5, 58, 1), (10, 46, 1), (10, 58, 2), (11, 53, 1), (46, 58, 1)]
+      parcela dezenas=7.680 parcela pares=1.233 | aparicoes somadas em Viradas=18
+J05: 05 10 11 38 46 53 | score=8.911 (99.4% do maximo) | soma=163 pares=3 baixas=3
+      fortes: [10, 46, 11] | top pares (dezenas, vezes juntas, z): [(38, 53, 42, 3.08), (5, 11, 41, 2.89), (10, 53, 38, 2.3)] | pares que ja sairam juntos na Virada: [(5, 10, 2), (5, 11, 2), (5, 53, 1), (10, 46, 1), (11, 53, 1), (38, 53, 1)]
+      parcela dezenas=7.444 parcela pares=1.467 | aparicoes somadas em Viradas=17
+
+>> 8 DEZENAS-CHAVE: 10 46 11 58 53 35 34 38
