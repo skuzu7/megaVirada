@@ -71,6 +71,7 @@ Gerado com a base até o concurso #3094 (03/12/2026) e publicado antes do sortei
 serve de comprovante.
 
 **Jogo de maior score:** `05 · 10 · 11 · 35 · 46 · 53`
+
 **8 dezenas-chave:** `10 · 46 · 11 · 58 · 53 · 35 · 34 · 38`
 
 <details>
@@ -100,7 +101,7 @@ serve de comprovante.
 ## Como o modelo funciona
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[API da Caixa] --> B[(3.094 sorteios)]
     B --> C["20 features por dezena<br/>só com o passado"]
     C --> D[6 modelos]
